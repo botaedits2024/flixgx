@@ -1,0 +1,439 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Source+Serif+Pro:wght@400;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inconsolata:wght@400;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Source+Sans+Pro&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Source+Serif+Pro&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Source+Code+Pro&display=swap");
+
+@tailwind base;
+
+/* Hide scrollbar for content rows */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Netflix-inspired dark theme as default */
+    --background: 0 0% 96%;
+    --foreground: 0 0% 9%;
+
+    /* Skeleton loader tokens */
+    --skeleton-base: 0 0% 18%;
+    --skeleton-shine: 0 0% 28%;
+
+    --card: 0 0% 98%;
+    --card-foreground: 0 0% 9%;
+
+    --popover: 0 0% 89%;
+    --popover-foreground: 0 0% 9%;
+
+    /* Amber/Yellow accent */
+    --primary: 20 90% 48%;
+    --primary-foreground: 33 100% 96%;
+
+    --secondary: 0 0% 32%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 0 0% 63%;
+    --muted-foreground: 0 0% 9%;
+
+    --accent: 47 100% 96%;
+    --accent-foreground: 37 92% 50%;
+
+    --destructive: 0 72% 50%;
+    --destructive-foreground: 0 85% 97%;
+
+    --border: 0 0% 83%;
+    --input: 0 0% 83%;
+    --ring: 20 90% 48%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 8%;
+    --sidebar-foreground: 0 0% 9%;
+    --sidebar-primary: 20 90% 48%;
+    --sidebar-primary-foreground: 33 100% 96%;
+    --sidebar-accent: 0 0% 32%;
+    --sidebar-accent-foreground: 0 0% 98%;
+    --sidebar-border: 0 0% 83%;
+    --sidebar-ring: 20 90% 48%;
+
+    /* Accent colors */
+    --accent-yellow: 45 93% 47%;
+    --netflix-dark: 0 0% 5%;
+    --netflix-gray: 0 0% 18%;
+    --netflix-light-gray: 0 0% 45%;
+
+    /* Surface colors */
+    --surface: 0 0% 8%;
+    --surface-light: 0 0% 12%;
+    --surface-hover: 0 0% 16%;
+
+    /* Glow effects */
+    --glow-primary: 45 93% 47%;
+    --chart-1: 27 95% 60%;
+    --chart-2: 43 96% 56%;
+    --chart-3: 47 95% 53%;
+    --chart-4: 24 94% 53%;
+    --chart-5: 0 0% 45%;
+    --sidebar: 0 0% 98%;
+    --font-sans: 'Roboto', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif;
+    --font-serif: 'Libre Caslon Text', ui-serif, Georgia, Cambria, 'Times New Roman', Times, serif;
+    --font-mono: 'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
+    --shadow-2xs: 0 1px 3px 0px hsl(0 0% 0% / 0.05);
+    --shadow-xs: 0 1px 3px 0px hsl(0 0% 0% / 0.05);
+    --shadow-sm: 0 1px 3px 0px hsl(0 0% 0% / 0.1), 0 1px 2px -1px hsl(0 0% 0% / 0.1);
+    --shadow: 0 1px 3px 0px hsl(0 0% 0% / 0.1), 0 1px 2px -1px hsl(0 0% 0% / 0.1);
+    --shadow-md: 0 1px 3px 0px hsl(0 0% 0% / 0.1), 0 2px 4px -1px hsl(0 0% 0% / 0.1);
+    --shadow-lg: 0 1px 3px 0px hsl(0 0% 0% / 0.1), 0 4px 6px -1px hsl(0 0% 0% / 0.1);
+    --shadow-xl: 0 1px 3px 0px hsl(0 0% 0% / 0.1), 0 8px 10px -1px hsl(0 0% 0% / 0.1);
+    --shadow-2xl: 0 1px 3px 0px hsl(0 0% 0% / 0.25);
+    --tracking-normal: 0em;
+    --spacing: 0.25rem;
+  }
+
+  /* Light mode theme — warm cream editorial */
+  .light {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 10%;
+
+    --card: 0 0% 98%;
+    --card-foreground: 0 0% 10%;
+
+    --popover: 0 0% 99%;
+    --popover-foreground: 0 0% 10%;
+
+    --primary: 38 85% 50%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 0 0% 94%;
+    --secondary-foreground: 0 0% 15%;
+
+    --muted: 0 0% 92%;
+    --muted-foreground: 0 0% 40%;
+
+    --accent: 38 40% 94%;
+    --accent-foreground: 30 80% 35%;
+
+    --destructive: 0 72% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 0 0% 88%;
+    --input: 0 0% 88%;
+    --ring: 38 85% 50%;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 0 0% 15%;
+    --sidebar-primary: 38 85% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 0 0% 94%;
+    --sidebar-accent-foreground: 0 0% 10%;
+    --sidebar-border: 0 0% 88%;
+    --sidebar-ring: 38 85% 50%;
+
+  /* Light mode surfaces */
+    --surface: 0 0% 100%;
+    --surface-light: 0 0% 96%;
+    --surface-hover: 0 0% 92%;
+
+    /* Skeleton loader tokens */
+    --skeleton-base: 0 0% 88%;
+    --skeleton-shine: 0 0% 96%;
+
+    /* Light mode accent */
+    --accent-yellow: 38 85% 50%;
+    --netflix-dark: 0 0% 10%;
+    --netflix-gray: 0 0% 90%;
+    --netflix-light-gray: 0 0% 55%;
+
+    --glow-primary: 38 85% 50%;
+
+    --shadow-2xs: 0 1px 2px 0px hsl(30 20% 20% / 0.04);
+    --shadow-xs: 0 1px 3px 0px hsl(30 20% 20% / 0.06);
+    --shadow-sm: 0 2px 6px -1px hsl(30 20% 20% / 0.08), 0 1px 2px -1px hsl(30 20% 20% / 0.04);
+    --shadow-md: 0 4px 12px -2px hsl(30 20% 20% / 0.1), 0 2px 4px -2px hsl(30 20% 20% / 0.06);
+    --shadow-lg: 0 8px 24px -4px hsl(30 20% 20% / 0.12), 0 4px 8px -4px hsl(30 20% 20% / 0.06);
+    --shadow-xl: 0 16px 40px -8px hsl(30 20% 20% / 0.14), 0 8px 16px -8px hsl(30 20% 20% / 0.06);
+    --shadow-2xl: 0 24px 56px -12px hsl(30 20% 20% / 0.2);
+  }
+
+  .dark {
+    --background: 0 0% 9%;
+    --foreground: 0 0% 98%;
+
+    /* Skeleton loader tokens */
+    --skeleton-base: 0 0% 18%;
+    --skeleton-shine: 0 0% 28%;
+
+    --card: 0 0% 14%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 0 0% 25%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 27 95% 60%;
+    --primary-foreground: 12 81% 14%;
+
+    --secondary: 0 0% 45%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 0 0% 45%;
+    --muted-foreground: 0 0% 98%;
+
+    --accent: 20 91% 14%;
+    --accent-foreground: 43 96% 56%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 85% 97%;
+
+    --border: 0 0% 32%;
+    --input: 0 0% 32%;
+    --ring: 27 95% 60%;
+
+    --sidebar-background: 0 0% 8%;
+    --sidebar-foreground: 0 0% 98%;
+    --sidebar-primary: 27 95% 60%;
+    --sidebar-primary-foreground: 12 81% 14%;
+    --sidebar-accent: 43 96% 56%;
+    --sidebar-accent-foreground: 20 91% 14%;
+    --sidebar-border: 0 0% 32%;
+    --sidebar-ring: 27 95% 60%;
+    --chart-1: 30 97% 72%;
+    --chart-2: 45 96% 64%;
+    --chart-3: 48 96% 76%;
+    --chart-4: 27 95% 60%;
+    --chart-5: 0 0% 45%;
+    --sidebar: 0 0% 14%;
+    --shadow-2xs: 0 1px 3px 0px hsl(0 0% 0% / 0.05);
+    --shadow-xs: 0 1px 3px 0px hsl(0 0% 0% / 0.05);
+    --shadow-sm: 0 1px 3px 0px hsl(0 0% 0% / 0.1), 0 1px 2px -1px hsl(0 0% 0% / 0.1);
+    --shadow: 0 1px 3px 0px hsl(0 0% 0% / 0.1), 0 1px 2px -1px hsl(0 0% 0% / 0.1);
+    --shadow-md: 0 1px 3px 0px hsl(0 0% 0% / 0.1), 0 2px 4px -1px hsl(0 0% 0% / 0.1);
+    --shadow-lg: 0 1px 3px 0px hsl(0 0% 0% / 0.1), 0 4px 6px -1px hsl(0 0% 0% / 0.1);
+    --shadow-xl: 0 1px 3px 0px hsl(0 0% 0% / 0.1), 0 8px 10px -1px hsl(0 0% 0% / 0.1);
+    --shadow-2xl: 0 1px 3px 0px hsl(0 0% 0% / 0.25);
+    --radius: 0rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+
+  h1, h2, h3 {
+    @apply font-display tracking-wide;
+  }
+}
+
+/* Light mode navbar overrides */
+.light .navbar-scrolled {
+  background: hsl(40 33% 97% / 0.92);
+  backdrop-filter: blur(20px) saturate(1.6);
+  border-bottom: 1px solid hsl(35 20% 87% / 0.6);
+  box-shadow: 0 1px 12px -3px hsl(30 20% 20% / 0.08);
+}
+
+.light .navbar-transparent {
+  background: linear-gradient(to bottom, hsl(40 33% 97% / 0.8), transparent);
+}
+
+.dark .navbar-scrolled {
+  background: hsl(0 0% 0% / 0.95);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid hsl(0 0% 100% / 0.05);
+}
+
+.dark .navbar-transparent {
+  background: linear-gradient(to bottom, hsl(0 0% 0% / 0.9), hsl(0 0% 0% / 0.5), transparent);
+}
+
+/* Light mode text color overrides for navbar elements */
+.light .navbar-glass [class*="text-white"] {
+  color: hsl(30 10% 20%);
+}
+
+.light .navbar-glass [class*="text-white"]:hover {
+  color: hsl(30 10% 8%);
+}
+
+.light .navbar-glass [class*="bg-white/5"] {
+  background: hsl(30 10% 12% / 0.06);
+}
+
+.light .navbar-glass [class*="border-white/10"] {
+  border-color: hsl(30 10% 12% / 0.1);
+}
+
+/* Netflix-style utilities */
+@layer utilities {
+  /* Theme-aware skeleton loader */
+  .skeleton-block {
+    background-color: hsl(var(--skeleton-base));
+    position: relative;
+    overflow: hidden;
+  }
+
+  .skeleton-block::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      90deg,
+      transparent 0%,
+      hsl(var(--skeleton-shine)) 50%,
+      transparent 100%
+    );
+    animation: skeleton-sweep 1.8s ease-in-out infinite;
+    transform: translateX(-100%);
+  }
+
+  @keyframes skeleton-sweep {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(100%); }
+  }
+
+  .glass {
+    @apply bg-black/60 backdrop-blur-xl border border-white/10;
+  }
+
+  :is(.light) .glass {
+    background: hsl(40 40% 99% / 0.7);
+    backdrop-filter: blur(20px) saturate(1.8);
+    border-color: hsl(35 20% 87% / 0.6);
+  }
+
+  .glass-dark {
+    @apply bg-black/80 backdrop-blur-xl border border-white/5;
+  }
+
+  :is(.light) .glass-dark {
+    background: hsl(40 30% 96% / 0.85);
+    backdrop-filter: blur(24px) saturate(1.6);
+    border-color: hsl(35 20% 87% / 0.5);
+  }
+
+  .glass-card {
+    @apply bg-gradient-to-br from-black/80 to-black/60 backdrop-blur-md border border-white/5;
+  }
+
+  :is(.light) .glass-card {
+    background: linear-gradient(135deg, hsl(40 40% 99% / 0.9), hsl(40 30% 96% / 0.8));
+    backdrop-filter: blur(16px) saturate(1.4);
+    border-color: hsl(35 20% 87% / 0.4);
+    box-shadow: 0 4px 16px -4px hsl(30 20% 20% / 0.08);
+  }
+
+  .text-gradient-amber {
+    @apply bg-gradient-to-r from-amber-400 via-yellow-500 to-amber-600 bg-clip-text text-transparent;
+  }
+
+  :is(.light) .text-gradient-amber {
+    background-image: linear-gradient(135deg, hsl(30 80% 42%), hsl(38 85% 50%), hsl(25 75% 38%));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .glow-amber {
+    box-shadow: 0 0 40px hsl(45 93% 47% / 0.4), 0 0 80px hsl(45 93% 47% / 0.2);
+  }
+
+  :is(.light) .glow-amber {
+    box-shadow: 0 4px 24px hsl(38 85% 50% / 0.2), 0 8px 40px hsl(38 85% 50% / 0.1);
+  }
+
+  .glow-subtle {
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+  }
+
+  :is(.light) .glow-subtle {
+    box-shadow: 0 4px 20px hsl(30 20% 20% / 0.1);
+  }
+
+  .netflix-button {
+    @apply bg-primary hover:bg-primary/90 text-primary-foreground font-semibold transition-all duration-200;
+  }
+
+  .netflix-card {
+    @apply bg-card border-none rounded-sm overflow-hidden transition-transform duration-300 hover:scale-105 hover:z-10;
+  }
+
+  :is(.light) .netflix-card {
+    box-shadow: 0 2px 12px -3px hsl(30 20% 20% / 0.1);
+    border-radius: 0.75rem;
+  }
+
+  :is(.light) .netflix-card:hover {
+    box-shadow: 0 8px 30px -6px hsl(30 20% 20% / 0.18);
+  }
+
+  .card-shine {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .card-shine::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      105deg,
+      transparent 40%,
+      rgba(255, 255, 255, 0.02) 45%,
+      rgba(255, 255, 255, 0.04) 50%,
+      rgba(255, 255, 255, 0.02) 55%,
+      transparent 60%
+    );
+    transform: translateX(-100%);
+    transition: transform 0.6s ease;
+  }
+
+  :is(.light) .card-shine::before {
+    background: linear-gradient(
+      105deg,
+      transparent 40%,
+      hsl(38 85% 50% / 0.04) 45%,
+      hsl(38 85% 50% / 0.08) 50%,
+      hsl(38 85% 50% / 0.04) 55%,
+      transparent 60%
+    );
+  }
+
+  .card-shine:hover::before {
+    transform: translateX(100%);
+  }
+}
